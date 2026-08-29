@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(wsl_demo LANGUAGES C)
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
+    project(wsl_demo LANGUAGES C)
+endif()
 
 set(CMAKE_C_STANDARD 17)
 set(CMAKE_C_STANDARD_REQUIRED ON)
